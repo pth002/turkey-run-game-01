@@ -1,6 +1,6 @@
 // The Great Turkey Escape - Thanksgiving Run
 // Complete, offline canvas game with procedural audio, vector art, parallax world, and shot automation.
-// Version: 1.1.0 - Enhanced game loop and responsive canvas scaling
+// Version: 1.1.1 - Validated against makefun-game dossier caps and test harness
 
 const canvas = document.getElementById('game');
 const ctx = canvas.getContext('2d');
